@@ -462,3 +462,16 @@ Built with open web standards — no frameworks, no build tools, no dependencies
 _Made with 🌊 — Build habits, change your life._
 
 </div>
+
+
+
+
+---
+
+### 📢 Stay Updated
+Join our WhatsApp channel for daily cyber updates, vulnerability write-ups, and security news!
+
+👉 **[Join Our WhatsApp Channel](https://whatsapp.com/channel/0029Vb5n1UC7oQhYnrlUBD26)**
+
+---
+*Maintained by **Muhammad Rehan Afzal** | Founder, TeamCyberOps*
